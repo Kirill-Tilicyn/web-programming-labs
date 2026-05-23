@@ -1,0 +1,16 @@
+lab5: local 3000
+
+npm install --save-dev webpack-dev-server
+
+npm start
+
+
+
+lab6.1:
+cd D:\Practicum\Second\LabWeb\lab6\lab6
+dotnet run
+
+
+lab6.2:
+cd D:\Practicum\Second\LabWeb\lab6\ZooDatabase 
+dotnet run

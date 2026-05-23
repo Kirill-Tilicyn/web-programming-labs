@@ -1,0 +1,11 @@
+.myTitle {
+
+    font-family: 'Press Start 2P', cursive;
+
+    font-size: 32px;
+    font-weight: 400;
+    color: #3f3f3f;
+
+    text-shadow: 4px 4px 0px #bababa;
+    text-transform: uppercase;
+}
